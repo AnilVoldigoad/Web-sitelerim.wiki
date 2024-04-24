@@ -1,2 +1,2 @@
 Bilgisayar hastanesi : http://anil-kilinc.free.nf/Kurumsal-site
-Dişçi : hesoyam.free.nf/kurumsal
+Dişçi : http://hesoyam.free.nf/kurumsal
